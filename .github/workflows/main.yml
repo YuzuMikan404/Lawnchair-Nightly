@@ -168,7 +168,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: lawnchair-smoke-test-${{ github.run_id }}
-          retention-days: 14
+          retention-days: 3
           if-no-files-found: ignore
           path: |
             logcat.txt
